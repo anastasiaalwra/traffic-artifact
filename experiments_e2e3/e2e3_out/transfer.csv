@@ -1,0 +1,16 @@
+train,test,features,accuracy
+baseline_ollama_generate,llamacpp_chat,size7,0.16666666666666666
+baseline_ollama_generate,llamacpp_chat,timing14,0.9416666666666667
+baseline_ollama_generate,llamacpp_chat,enc21,0.49833333333333335
+llamacpp_chat,baseline_ollama_generate,size7,0.15333333333333332
+llamacpp_chat,baseline_ollama_generate,timing14,0.7816666666666666
+llamacpp_chat,baseline_ollama_generate,enc21,0.785
+alias_chat,llamacpp_chat,size7,0.16666666666666666
+alias_chat,llamacpp_chat,timing14,0.91
+alias_chat,llamacpp_chat,enc21,0.8233333333333334
+llamacpp_chat,alias_chat,size7,0.16666666666666666
+llamacpp_chat,alias_chat,timing14,0.8266666666666667
+llamacpp_chat,alias_chat,enc21,0.6916666666666667
+baseline_ollama_generate,alias_chat,size7,0.18333333333333332
+baseline_ollama_generate,alias_chat,timing14,0.9666666666666667
+baseline_ollama_generate,alias_chat,enc21,0.515

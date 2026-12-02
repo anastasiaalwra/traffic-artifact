@@ -1,0 +1,7 @@
+,deepse,falcon,gemma2,granit,qwen_1,tinyll
+deepseek-r1_1.5b,100,0,0,0,0,0
+falcon3_1b,0,58,16,9,14,3
+gemma2_2b,0,12,63,12,7,6
+granite3.1-moe_1b,0,6,8,57,3,26
+qwen_1.8b,0,14,9,3,64,10
+tinyllama,1,3,8,23,5,60

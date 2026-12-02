@@ -1,0 +1,8 @@
+experiments_e2e3/csvs_alias_chat/
+experiments_e2e3/csvs_llamacpp_chat/
+experiments_e2e3/pcaps_*/*/
+*.pcap
+e1_out/cache_*.pkl
+venv/
+__pycache__/
+experiments_e2e3/*.log

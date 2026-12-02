@@ -1,0 +1,25 @@
+train,test,set,acc
+six CPU hosts,g5,size7,0.9075896580483735
+six CPU hosts,g5,timing14,0.19241034195162637
+six CPU hosts,g5,all35,0.6211009174311928
+six CPU hosts,g6,size7,0.9098497495826378
+six CPU hosts,g6,timing14,0.18814691151919866
+six CPU hosts,g6,all35,0.6186143572621036
+both GPU hosts,c6g,size7,0.9052631578947368
+both GPU hosts,c6g,timing14,0.1871345029239766
+both GPU hosts,c6g,all35,0.1871345029239766
+both GPU hosts,c6i,size7,0.8908180300500834
+both GPU hosts,c6i,timing14,0.18614357262103504
+both GPU hosts,c6i,all35,0.18614357262103504
+both GPU hosts,c7a,size7,0.8981636060100167
+both GPU hosts,c7a,timing14,0.18363939899833054
+both GPU hosts,c7a,all35,0.18380634390651082
+both GPU hosts,c7g,size7,0.9086883876357559
+both GPU hosts,c7g,timing14,0.18546365914786964
+both GPU hosts,c7g,all35,0.18554720133667502
+both GPU hosts,c7i,size7,0.8836393989983305
+both GPU hosts,c7i,timing14,0.18530884808013354
+both GPU hosts,c7i,all35,0.18530884808013354
+both GPU hosts,laptopA,size7,0.8921666666666667
+both GPU hosts,laptopA,timing14,0.185
+both GPU hosts,laptopA,all35,0.185

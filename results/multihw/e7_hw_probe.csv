@@ -1,0 +1,6 @@
+feature_set,mode,acc_mean,chance
+all35,pooled CV (session-confounded),0.9415907710989678,0.16666666666666666
+size21,pooled CV (session-confounded),0.17844565877352764,0.16666666666666666
+timing14,pooled CV (session-confounded),0.9283545840922891,0.16666666666666666
+meta3,pooled CV (session-confounded),0.5230570734669096,0.16666666666666666
+invariant3,pooled CV (session-confounded),0.7083788706739527,0.16666666666666666

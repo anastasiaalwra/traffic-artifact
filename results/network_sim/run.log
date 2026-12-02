@@ -1,0 +1,136 @@
+600 captures, 6 models, 100 prompts
+feature check passed (array features == features_of_csv)
+jitter          0.0 ms seed 0  done (14 s)
+jitter          0.0 ms seed 1  done (22 s)
+jitter          0.0 ms seed 2  done (29 s)
+jitter          0.5 ms seed 0  done (35 s)
+jitter          0.5 ms seed 1  done (41 s)
+jitter          0.5 ms seed 2  done (48 s)
+jitter          1.0 ms seed 0  done (55 s)
+jitter          1.0 ms seed 1  done (62 s)
+jitter          1.0 ms seed 2  done (69 s)
+jitter          2.0 ms seed 0  done (77 s)
+jitter          2.0 ms seed 1  done (83 s)
+jitter          2.0 ms seed 2  done (90 s)
+jitter          5.0 ms seed 0  done (97 s)
+jitter          5.0 ms seed 1  done (104 s)
+jitter          5.0 ms seed 2  done (110 s)
+jitter         10.0 ms seed 0  done (117 s)
+jitter         10.0 ms seed 1  done (124 s)
+jitter         10.0 ms seed 2  done (130 s)
+jitter         20.0 ms seed 0  done (137 s)
+jitter         20.0 ms seed 1  done (143 s)
+jitter         20.0 ms seed 2  done (150 s)
+jitter         50.0 ms seed 0  done (157 s)
+jitter         50.0 ms seed 1  done (165 s)
+jitter         50.0 ms seed 2  done (171 s)
+jitter+merge    0.0 ms seed 0  done (179 s)
+jitter+merge    0.0 ms seed 1  done (187 s)
+jitter+merge    0.0 ms seed 2  done (195 s)
+jitter+merge    0.5 ms seed 0  done (202 s)
+jitter+merge    0.5 ms seed 1  done (210 s)
+jitter+merge    0.5 ms seed 2  done (217 s)
+jitter+merge    1.0 ms seed 0  done (225 s)
+jitter+merge    1.0 ms seed 1  done (232 s)
+jitter+merge    1.0 ms seed 2  done (240 s)
+jitter+merge    2.0 ms seed 0  done (247 s)
+jitter+merge    2.0 ms seed 1  done (254 s)
+jitter+merge    2.0 ms seed 2  done (262 s)
+jitter+merge    5.0 ms seed 0  done (271 s)
+jitter+merge    5.0 ms seed 1  done (278 s)
+jitter+merge    5.0 ms seed 2  done (286 s)
+jitter+merge   10.0 ms seed 0  done (293 s)
+jitter+merge   10.0 ms seed 1  done (301 s)
+jitter+merge   10.0 ms seed 2  done (309 s)
+jitter+merge   20.0 ms seed 0  done (316 s)
+jitter+merge   20.0 ms seed 1  done (323 s)
+jitter+merge   20.0 ms seed 2  done (331 s)
+jitter+merge   50.0 ms seed 0  done (338 s)
+jitter+merge   50.0 ms seed 1  done (346 s)
+jitter+merge   50.0 ms seed 2  done (353 s)
+                                realistic        matched       
+                                     mean    std    mean    std
+scenario     level_ms subset                                   
+jitter       0.0      all35         0.990  0.000   0.990  0.000
+                      size7         0.870  0.000   0.870  0.000
+                      timing14      0.942  0.000   0.942  0.000
+                      visible21     0.992  0.000   0.992  0.000
+             0.5      all35         0.990  0.000   0.990  0.000
+                      size7         0.870  0.000   0.870  0.000
+                      timing14      0.942  0.001   0.938  0.003
+                      visible21     0.992  0.000   0.992  0.000
+             1.0      all35         0.990  0.000   0.989  0.001
+                      size7         0.870  0.000   0.870  0.000
+                      timing14      0.938  0.003   0.937  0.002
+                      visible21     0.992  0.000   0.991  0.001
+             2.0      all35         0.989  0.001   0.990  0.000
+                      size7         0.870  0.000   0.870  0.000
+                      timing14      0.932  0.003   0.936  0.003
+                      visible21     0.991  0.001   0.991  0.001
+             5.0      all35         0.988  0.000   0.989  0.001
+                      size7         0.870  0.000   0.870  0.000
+                      timing14      0.890  0.002   0.933  0.007
+                      visible21     0.990  0.000   0.990  0.002
+             10.0     all35         0.988  0.000   0.989  0.003
+                      size7         0.870  0.000   0.870  0.000
+                      timing14      0.864  0.003   0.928  0.000
+                      visible21     0.989  0.001   0.991  0.001
+             20.0     all35         0.989  0.001   0.988  0.001
+                      size7         0.870  0.000   0.870  0.000
+                      timing14      0.806  0.011   0.920  0.003
+                      visible21     0.986  0.001   0.988  0.002
+             50.0     all35         0.943  0.003   0.984  0.001
+                      size7         0.870  0.000   0.870  0.000
+                      timing14      0.597  0.018   0.912  0.001
+                      visible21     0.899  0.003   0.983  0.001
+jitter+merge 0.0      all35         0.990  0.000   0.990  0.000
+                      size7         0.850  0.000   0.887  0.000
+                      timing14      0.933  0.000   0.937  0.000
+                      visible21     0.992  0.000   0.992  0.000
+             0.5      all35         0.990  0.000   0.990  0.000
+                      size7         0.852  0.003   0.876  0.006
+                      timing14      0.937  0.002   0.934  0.007
+                      visible21     0.991  0.001   0.992  0.000
+             1.0      all35         0.990  0.000   0.989  0.001
+                      size7         0.852  0.004   0.869  0.003
+                      timing14      0.935  0.002   0.934  0.006
+                      visible21     0.992  0.000   0.992  0.000
+             2.0      all35         0.990  0.000   0.989  0.001
+                      size7         0.857  0.003   0.868  0.005
+                      timing14      0.934  0.001   0.932  0.003
+                      visible21     0.991  0.001   0.992  0.000
+             5.0      all35         0.989  0.001   0.989  0.001
+                      size7         0.859  0.004   0.873  0.004
+                      timing14      0.888  0.003   0.933  0.007
+                      visible21     0.989  0.001   0.990  0.002
+             10.0     all35         0.988  0.000   0.989  0.002
+                      size7         0.826  0.005   0.880  0.003
+                      timing14      0.861  0.005   0.922  0.003
+                      visible21     0.989  0.002   0.989  0.003
+             20.0     all35         0.977  0.001   0.986  0.001
+                      size7         0.617  0.006   0.929  0.006
+                      timing14      0.678  0.012   0.906  0.004
+                      visible21     0.980  0.002   0.987  0.002
+             50.0     all35         0.396  0.004   0.974  0.005
+                      size7         0.382  0.002   0.942  0.007
+                      timing14      0.248  0.006   0.784  0.008
+                      visible21     0.354  0.005   0.973  0.003
+                       median_packets_kept  median_ipt_ms
+scenario     level_ms                                    
+jitter       0.0                     1.000         45.469
+             0.5                     1.000         45.466
+             1.0                     1.000         45.488
+             2.0                     1.000         45.480
+             5.0                     1.000         45.655
+             10.0                    1.000         45.672
+             20.0                    1.000         44.965
+             50.0                    1.000         33.225
+jitter+merge 0.0                     0.997         45.577
+             0.5                     0.997         45.626
+             1.0                     0.998         45.597
+             2.0                     0.998         45.664
+             5.0                     0.998         45.781
+             10.0                    0.992         45.852
+             20.0                    0.942         46.494
+             50.0                    0.704         53.302
+total 353 s

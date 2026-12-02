@@ -1,0 +1,34 @@
+{
+ "condition": "alias_chat",
+ "date": "2026-11-25T03:41:58.611975",
+ "threads": 4,
+ "prompts_sha256": "c702ae6d44c9a6dc077bf256c4a31e0862eedd383500a0b14be06cf2ef6b107f",
+ "alias": {
+  "falcon3:1b": "slm-a",
+  "granite3.1-moe:1b": "slm-b",
+  "deepseek-r1:1.5b": "slm-c",
+  "tinyllama": "slm-d",
+  "gemma2:2b": "slm-e",
+  "qwen:1.8b": "slm-f"
+ },
+ "ollama_version": {
+  "version": "0.32.5"
+ },
+ "digests": {
+  "falcon3:1b": "5449d006a9c78700d1e319d00d6cc0fa4b92fac29d72ef0d7e2854ec32fe5c13",
+  "granite3.1-moe:1b": "3269ce3e31ea68da5ddb7926628b5bb1d25146d4f32424f35e748dd17e4013a0",
+  "deepseek-r1:1.5b": "e0979632db5a88d1a53884cb2a941772d10ff5d055aabaa6801c4e36f3a6c2d7",
+  "tinyllama": "2644915ede352ea7bdfaff0bfac0be74c719d5d5202acb63a6fb095b52f394a4",
+  "gemma2:2b": "8ccf136fdd5298f3ffe2d69862750ea7fb56555fa4d5b18c04e3fa4d82ee09d7",
+  "qwen:1.8b": "b6e8ec2e7126ea21d1817e28ad69a2bebdd5547a9af223fbb927054dc66fc4ce"
+ },
+ "alias_digests": {
+  "slm-a": "5449d006a9c78700d1e319d00d6cc0fa4b92fac29d72ef0d7e2854ec32fe5c13",
+  "slm-b": "3269ce3e31ea68da5ddb7926628b5bb1d25146d4f32424f35e748dd17e4013a0",
+  "slm-c": "e0979632db5a88d1a53884cb2a941772d10ff5d055aabaa6801c4e36f3a6c2d7",
+  "slm-d": "2644915ede352ea7bdfaff0bfac0be74c719d5d5202acb63a6fb095b52f394a4",
+  "slm-e": "8ccf136fdd5298f3ffe2d69862750ea7fb56555fa4d5b18c04e3fa4d82ee09d7",
+  "slm-f": "b6e8ec2e7126ea21d1817e28ad69a2bebdd5547a9af223fbb927054dc66fc4ce"
+ },
+ "uname": "Linux anon 6.6.87.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:30:46 UTC 2025 x86_64"
+}

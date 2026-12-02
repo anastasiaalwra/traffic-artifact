@@ -1,0 +1,5 @@
+feature_set,holdout,cv_mean
+ALL (35),0.9917,0.9900
+NO packet_length (28),0.9500,0.9450
+TIMING only (14),0.9500,0.9517
+"CONTENT only, no timing (21)",0.9333,0.9117

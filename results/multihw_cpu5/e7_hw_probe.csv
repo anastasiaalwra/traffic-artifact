@@ -1,0 +1,6 @@
+feature_set,mode,acc_mean,chance
+all35,cross-replicate,0.7832080921147675,0.2
+size21,cross-replicate,0.19929851902630902,0.2
+timing14,cross-replicate,0.7507282155859498,0.2
+meta3,cross-replicate,0.48984594549218075,0.2
+invariant3,cross-replicate,0.6917354684581218,0.2
