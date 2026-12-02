@@ -1,0 +1,19 @@
+  Model
+    architecture        qwen2    
+    parameters          2B       
+    context length      32768    
+    embedding length    2048     
+    quantization        Q4_0     
+
+  Capabilities
+    completion    
+
+  Parameters
+    stop    "<|im_start|>"    
+    stop    "<|im_end|>"      
+
+  License
+    Tongyi Qianwen RESEARCH LICENSE AGREEMENT         
+    Tongyi Qianwen Release Date: November 30, 2023    
+    ...                                               
+

@@ -1,0 +1,6 @@
+Architecture:                            x86_64
+CPU(s):                                  8
+Model name:                              AMD EPYC 9R14
+BIOS Model name:                         AMD EPYC 9R14  CPU @ 2.6GHz
+Thread(s) per core:                      1
+Core(s) per socket:                      8

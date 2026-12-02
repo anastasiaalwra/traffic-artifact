@@ -1,0 +1,6 @@
+Architecture:                            x86_64
+CPU(s):                                  4
+Model name:                              AMD EPYC 7R13 Processor
+BIOS Model name:                         AMD EPYC 7R13 Processor  CPU @ 2.6GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      2

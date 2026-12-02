@@ -1,0 +1,7 @@
+NAME                 ID              SIZE      MODIFIED    
+qwen:1.8b            b6e8ec2e7126    1.1 GB    5 hours ago    
+gemma2:2b            8ccf136fdd52    1.6 GB    5 hours ago    
+deepseek-r1:1.5b     e0979632db5a    1.1 GB    5 hours ago    
+granite3.1-moe:1b    3269ce3e31ea    1.4 GB    5 hours ago    
+falcon3:1b           5449d006a9c7    1.8 GB    5 hours ago    
+tinyllama:latest     2644915ede35    637 MB    5 hours ago    

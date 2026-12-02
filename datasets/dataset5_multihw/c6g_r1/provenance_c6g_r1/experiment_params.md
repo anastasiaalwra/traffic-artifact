@@ -1,0 +1,10 @@
+- Run: c6g_r1
+- Capture: capture_interleaved.py --passes 5 --per-pass 20 - 1 prompt = 1 pcap = 1 sample, interface `lo`, N=100/model.
+- Ollama API: /api/generate, stream=true. temperature/num_predict NOT set -> Ollama DEFAULTS.
+- Capture timings: start_settle=1.0s, close_settle=2.0s, kill_wait=2.0s.
+- EC2 instance type: c6g.2xlarge
+- EC2 AMI: ami-06091221e434950ae
+- EC2 availability zone: us-east-1d
+- Ollama version pin: 0.32.5
+- Model digests: all 6 model IDs match laptop A (provenance_interleaved/ollama_list.txt)
+- Plan: plans/aws_hardware_transfer.md

@@ -1,0 +1,1 @@
+frame.number,frame.time_epoch,ip.src,ip.dst,tcp.srcport,tcp.dstport,http.request.method,http.request.uri,http.response.code,tcp.len,tcp.payload,payload_text,ipt,token

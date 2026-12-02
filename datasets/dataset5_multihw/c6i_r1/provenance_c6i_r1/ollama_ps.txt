@@ -1,0 +1,2 @@
+NAME                ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+tinyllama:latest    2644915ede35    735 MB    100% CPU     2048       2 minutes from now    

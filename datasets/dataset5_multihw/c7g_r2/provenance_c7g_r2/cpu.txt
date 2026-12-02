@@ -1,0 +1,6 @@
+Architecture:                            aarch64
+CPU(s):                                  8
+Model name:                              Neoverse-V1
+BIOS Model name:                         AWS Graviton3 AWS Graviton3 CPU @ 2.6GHz
+Thread(s) per core:                      1
+Core(s) per socket:                      8

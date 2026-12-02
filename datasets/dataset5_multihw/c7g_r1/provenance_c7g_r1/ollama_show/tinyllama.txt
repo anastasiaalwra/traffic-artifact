@@ -1,0 +1,19 @@
+  Model
+    architecture        llama    
+    parameters          1B       
+    context length      2048     
+    embedding length    2048     
+    quantization        Q4_0     
+
+  Capabilities
+    completion    
+
+  Parameters
+    stop    "<|system|>"       
+    stop    "<|user|>"         
+    stop    "<|assistant|>"    
+    stop    "</s>"             
+
+  System
+    You are a helpful AI assistant.    
+

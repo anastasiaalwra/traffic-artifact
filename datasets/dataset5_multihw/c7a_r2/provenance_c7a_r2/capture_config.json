@@ -1,0 +1,17 @@
+{
+  "passes": 5,
+  "per_pass": 20,
+  "url": "http://localhost:11434",
+  "iface": "lo",
+  "bpf": null,
+  "http2": false,
+  "verify": true,
+  "models": [
+    "falcon3:1b",
+    "granite3.1-moe:1b",
+    "deepseek-r1:1.5b",
+    "tinyllama",
+    "gemma2:2b",
+    "qwen:1.8b"
+  ]
+}

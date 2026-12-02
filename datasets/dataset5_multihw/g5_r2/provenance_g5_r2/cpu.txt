@@ -1,0 +1,6 @@
+Architecture:                            x86_64
+CPU(s):                                  4
+Model name:                              AMD EPYC 7R32
+BIOS Model name:                         AMD EPYC 7R32  CPU @ 2.8GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      2

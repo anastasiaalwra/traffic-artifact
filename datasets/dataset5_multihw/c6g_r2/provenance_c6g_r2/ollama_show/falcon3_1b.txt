@@ -1,0 +1,21 @@
+  Model
+    architecture        llama    
+    parameters          1.7B     
+    context length      8192     
+    embedding length    2048     
+    quantization        Q8_0     
+
+  Capabilities
+    completion    
+
+  Parameters
+    stop    "<|system|>"       
+    stop    "<|user|>"         
+    stop    "<|end|>"          
+    stop    "<|assistant|>"    
+
+  License
+    Falcon 3 TII Falcon License    
+    December 2024                  
+    ...                            
+
