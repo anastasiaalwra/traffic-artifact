@@ -64,6 +64,7 @@ place before running `analyze_e2e3.py`.
 
 The raw packet captures (pcaps) are too large for this repository; they will be released on a public
 archive upon publication.
+The CSVs of the pilot dataset (`dataset1_cumulative`, about 7.8 GB, not used in the paper) are omitted from this copy; its capture and conversion code is included.
 
 Prompts: the first 100 lines of a public Kaggle dataset
 (<https://www.kaggle.com/datasets/anthonytherrien/ai-generated-prompts-dataset>), same order for every
