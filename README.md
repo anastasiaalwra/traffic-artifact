@@ -1,6 +1,6 @@
-# Lost in Transfer: What Network Fingerprints of Language Models Actually Measure (artifact)
+# Lost in Transfer: What Network Fingerprints of Language Models Actually Measure
 
-This readme file contains the capture code, the extracted per-packet CSVs, the
+This repository contains the capture code, the extracted per-packet CSVs, the
 analysis scripts and the result tables behind every number in the paper.
 
 **Setting.** A passive observer sees the traffic between a client and a server that runs one of six
@@ -62,13 +62,14 @@ folder (`csvs*/models/<model>/*.csv`). They reproduce every result **without** r
 The CSVs of the server experiment are compressed (`experiments_e2e3/csvs_*.tar.xz`); extract them in
 place before running `analyze_e2e3.py`.
 
-The raw packet captures (pcaps) are too large for this repository; they will be released on a public
-archive upon publication.
-The CSVs of the pilot dataset (`dataset1_cumulative`, about 7.8 GB, not used in the paper) are omitted from this copy; its capture and conversion code is included.
+The raw packet captures (pcaps) are too large for this repository and are available on request.
+The CSVs of the pilot dataset (`dataset1_cumulative`, about 7.8 GB, not used in the paper) are not
+included in this repository; its capture and conversion code is.
 
-Prompts: the first 100 lines of a public Kaggle dataset
+Prompts: the first 100 prompts of the *AI-Generated Prompts Dataset* by Anthony Therrien
 (<https://www.kaggle.com/datasets/anthonytherrien/ai-generated-prompts-dataset>), same order for every
-model. The exact prompts and their SHA-256 are in each dataset's `provenance*/prompts_used.jsonl`.
+model, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The exact prompts
+used, with their SHA-256 added, are in each dataset's `provenance*/prompts_used.jsonl`.
 
 ## Quick start
 
@@ -97,8 +98,8 @@ To capture new data (requires `tshark` and Ollama; `bash src/setup/system_depend
 
 Every capture run records hardware, OS, software versions, Ollama model digests, prompt hashes and
 per-file checksums under its `provenance*` folder (`PROVENANCE.md`). Host and user names in these
-records were anonymized for review. Some files refer to pre-registration plans (`plans/`) and to the
-paper sources (`paper/`); these are not part of the anonymized copy.
+records were replaced with `anon`. Some files refer to pre-registration plans (`plans/`) and to the
+paper sources (`paper/`); these are not included in this repository.
 
 ## TLS experiment
 
@@ -111,3 +112,10 @@ committed. See `datasets/README.md` for the two commands that create it.
   refer to the sections of an earlier report; the table above is the authoritative mapping.
 - All randomness is seeded (Random Forest seed 42; multi-host experiments seeds 42–51 with a fixed
   prompt-to-fold map).
+
+## License
+
+The prompt files (`**/prompts_used.jsonl`, `**/prompts.jsonl`) are a subset of the AI-Generated Prompts
+Dataset by Anthony Therrien (first 100 prompts, SHA-256 added) and are distributed under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The rest of this repository is licensed
+under the terms in [`LICENSE`](LICENSE).
