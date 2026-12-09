@@ -69,7 +69,8 @@ included in this repository; its capture and conversion code is.
 Prompts: the first 100 prompts of the *AI-Generated Prompts Dataset* by Anthony Therrien
 (<https://www.kaggle.com/datasets/anthonytherrien/ai-generated-prompts-dataset>), same order for every
 model, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The exact prompts
-used, with their SHA-256 added, are in each dataset's `provenance*/prompts_used.jsonl`.
+used are in each dataset's `provenance*/prompts_used.jsonl`; the SHA-256 of that file and of the full
+dataset are in the corresponding `PROVENANCE.md`.
 
 ## Quick start
 
@@ -115,7 +116,7 @@ committed. See `datasets/README.md` for the two commands that create it.
 
 ## License
 
-The prompt files (`**/prompts_used.jsonl`, `**/prompts.jsonl`) are a subset of the AI-Generated Prompts
-Dataset by Anthony Therrien (first 100 prompts, SHA-256 added) and are distributed under
+The prompt files (`**/prompts_used.jsonl`) contain the first 100 prompts of the AI-Generated Prompts
+Dataset by Anthony Therrien, stored as JSON lines, and are distributed under
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The rest of this repository is licensed
 under the terms in [`LICENSE`](LICENSE).
